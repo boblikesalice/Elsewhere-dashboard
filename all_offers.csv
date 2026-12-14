@@ -1,4 +1,5 @@
 company,id,title,location,url,date,source
+Crédit Agricole,2026-118086,Corporate Finance Analyst M/F/D H/F,FRANKFURT - Germany,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-corporate-finance-analyst-mfd-hf-reference--2026-118086--/,2026-12-14,creditagricole
 Crédit Agricole,2026-117348,Organization Project Manager F/M,TAIPEI - Taiwan,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-organization-project-manager-fm-reference--2026-117348--/,2026-12-12,creditagricole
 Crédit Agricole,2026-117343,Business Analyst,TOKYO - Japan,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170477-4-business-analyst-reference--2026-117343--/,2026-12-12,creditagricole
 Crédit Agricole,2026-117321,Coverage Analyst M/F,Buenos Aires - Argentina,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-coverage-analyst-mf-reference--2026-117321--/,2026-12-12,creditagricole
@@ -14,7 +15,6 @@ Crédit Agricole,2026-118123,Counterparty Credit Analyst  M/F,SYDNEY - Australia
 Crédit Agricole,2026-118099,Quantitative Research Analyst M/F,Singapour - Singapore,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-quantitative-research-analyst-mf-reference--2026-118099--/,2026-12-09,creditagricole
 Crédit Agricole,2026-112974,Human Resources Generalist,MADRID - Spain,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-human-resources-generalist-reference--2026-112974--/,2026-12-09,creditagricole
 Crédit Agricole,2026-118112,VIE CONTROLEUR DEPOSITAIRE (H/F) M/F,  Nyon - Switzerland,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170470-136-vie-controleur-depositaire-hf-mf-reference--2026-118112--/,2026-12-08,creditagricole
-Crédit Agricole,2026-118086,Corporate Finance Analyst M/F/D H/F,FRANKFURT - Germany,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-corporate-finance-analyst-mfd-hf-reference--2026-118086--/,2026-12-08,creditagricole
 Crédit Agricole,2026-118067,Crédit Officer (V.I.E) H/F,LUXEMBOURG - Luxembourg,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170470-127-credit-officer-vie-hf-reference--2026-118067--/,2026-12-07,creditagricole
 Crédit Agricole,2026-114613,VIE Prague - Compliance Officer M/F,  Prague - Czech Republic,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170469-124-vie-prague---compliance-officer-mf-reference--2026-114613--/,2026-12-07,creditagricole
 Crédit Agricole,2026-115637,Information Security Analyst M/F,TOKYO - Japan,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170477-4-information-security-analyst-mf-reference--2026-115637--/,2026-12-06,creditagricole
@@ -57,6 +57,19 @@ BNP Paribas,vie-corporate-coverage-associate-francfort-h-f,VIE - Corporate Cover
 BNP Paribas,vie-security-coordinator-goteborg-h-f,VIE - Security Coordinator - Göteborg H/F,"Göteborg, Comté de Västra Götaland, Suède",https://group.bnpparibas/emploi-carriere/offre-emploi/vie-security-coordinator-goteborg-h-f,,bnpparibas
 BNP Paribas,vie-it-production-support-oosterhout-h-f,VIE - IT Production Support - Oosterhout H/F,"Oosterhout, North Brabant, Pays-Bas",https://group.bnpparibas/emploi-carriere/offre-emploi/vie-it-production-support-oosterhout-h-f,,bnpparibas
 BNP Paribas,v-i-e-capital-market-p-l-specialist-lisbonne-h-f,"V.I.E - Capital Market P&L Specialist - Lisbonne , H/F","Lisbonne, Lisbonne, Portugal",https://group.bnpparibas/emploi-carriere/offre-emploi/v-i-e-capital-market-p-l-specialist-lisbonne-h-f,,bnpparibas
+Société Générale,26000MMU-en,V.I.E. Junior Business Analyst,"New York, Etats-Unis",https://careers.societegenerale.com/en/job-offers/vie-junior-business-analyst-26000MMU-en,2026-12-11,societegenerale
+Société Générale,26000O5N-en,V.I.E. Delta One Trader - ETF Market Making (m/f/d),"Francfort-sur-le-Main, Allemagne",https://careers.societegenerale.com/en/job-offers/vie-delta-one-trader-etf-market-making-m-f-d-26000O5N-en,2026-12-11,societegenerale
+Société Générale,26000O2B-en,V.I.E. Sales Notes Structures Assistant,"New York, Etats-Unis",https://careers.societegenerale.com/en/job-offers/vie-sales-notes-structures-assistant-26000O2B-en,2026-12-11,societegenerale
+Société Générale,26000O2K-en,V.I.E. Interest Rate Derivatives Trading Assistant,"New York, Etats-Unis",https://careers.societegenerale.com/en/job-offers/vie-interest-rate-derivatives-trading-assistant-26000O2K-en,2026-12-11,societegenerale
+Société Générale,26000NZV-en,V.I.E. Project Coordinator - Data Quality,"Varsovie, Pologne",https://careers.societegenerale.com/en/job-offers/vie-project-coordinator-data-quality-26000NZV-en,2026-12-08,societegenerale
+Société Générale,26000O04-en,V.I.E. ALM Specialist,République Tchèque,https://careers.societegenerale.com/en/job-offers/vie-alm-specialist-26000O04-en,2026-12-08,societegenerale
+Société Générale,26000LI7-en,V.I.E. Portfolio Risk Officer,"Montréal, Canada",https://careers.societegenerale.com/en/job-offers/vie-portfolio-risk-officer-26000LI7-en,2026-12-02,societegenerale
+Société Générale,26000NUD-en,V.I.E. Accounting Controller,"Montréal, Canada",https://careers.societegenerale.com/en/job-offers/vie-accounting-controller-26000NUD-en,2026-12-02,societegenerale
+Société Générale,26000M6T-en,V.I.E. Business Analyst,"Bucarest, Roumanie",https://careers.societegenerale.com/en/job-offers/vie-business-analyst-26000M6T-en,2026-11-20,societegenerale
+Société Générale,26000LUR-en,V.I.E. Building Management & Workplace Transformation,"Milan, Italie",https://careers.societegenerale.com/en/job-offers/vie-building-management-workplace-transformation-26000LUR-en,2026-11-06,societegenerale
+Société Générale,26000N15-en,V.I.E - IT QA TESTER (H/F),"Bucarest, Roumanie",https://careers.societegenerale.com/en/job-offers/vie-it-qa-tester-h-f-26000N15-en,2026-11-03,societegenerale
+Société Générale,26000M9A-en,V.I.E. Software Developer – Rapid Application Development,"Varsovie, Pologne",https://careers.societegenerale.com/en/job-offers/vie-software-developer-rapid-application-development-26000M9A-en,2026-10-21,societegenerale
+Société Générale,26000IXB-en,V.I.E. Project manager/PMO,"Milan, Italie",https://careers.societegenerale.com/en/job-offers/vie-project-manager-pmo-26000IXB-en,2026-09-04,societegenerale
 Hermès,24092,VIE - VOC Operator (H/F),"PANTIN, Île-de-France, France",https://talents.hermes.com/en/sites/CX_12001/job/24092,2026-11-17,hermes
 Hermès,24090,VIE - SOC/CERT Analyst Chine (H/F),"PANTIN, Île-de-France, France",https://talents.hermes.com/en/sites/CX_12001/job/24090,2026-11-09,hermes
 Hermès,23901,VIE - Regional Junior Legal Consel (H/F),Singapore,https://talents.hermes.com/en/sites/CX_12001/job/23901,2026-09-17,hermes
@@ -397,9 +410,9 @@ Renault,50281914,VIE Inde: Buyer Engineering Services H/F,Boulogne Billancourt,h
 Renault,50287924,VIE Inde : Ingénieur Stratégie Matériaux Produits Plats : Sélection des Matériaux et Enjeux Environnementaux F/H,Boulogne Billancourt,https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Boulogne-Billancourt/VIE-Inde---Ingnieur-Stratgie-Matriaux-Produits-Plats---Slection-des-Matriaux-et-Enjeux-Environnementaux-F-H_JOBREQ_50287924,Offre publiée il y a 25 jours,renault
 Dassault Aviation,15996,VIE 2027 - Ingénieur de production pour l'INDE F/H,Inde,https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-vie-2027-ingenieur-de-production-pour-l-inde-f-h_15996.aspx,2026-12-11,dassaultaviation
 Dassault Aviation,16009,VIE INGENIEUR DE PRODUCTION - NAGPUR - INDE F/H,NAGPUR - INDE,https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-vie-ingenieur-de-production-nagpur-inde-f-h_16009.aspx,2026-12-11,dassaultaviation
-Amaris Consulting,45717,IT Consultant (F/H/X),"Brussels, Belgium",https://careers.amaris.com/jobs/45717,2026-12-13,amaris
-Amaris Consulting,45651,VIE - Q&R Consultant (F/M/X) ,"Rotterdam, Netherlands",https://careers.amaris.com/jobs/45651,2026-12-13,amaris
-Amaris Consulting,45764,Consultant Développeur FullStack (F/H/X),"Brussels, Belgium",https://careers.amaris.com/jobs/45764,2026-12-13,amaris
+Amaris Consulting,45717,IT Consultant (F/H/X),"Brussels, Belgium",https://careers.amaris.com/jobs/45717,2026-12-14,amaris
+Amaris Consulting,45651,VIE - Q&R Consultant (F/M/X) ,"Rotterdam, Netherlands",https://careers.amaris.com/jobs/45651,2026-12-14,amaris
+Amaris Consulting,45764,Consultant Développeur FullStack (F/H/X),"Brussels, Belgium",https://careers.amaris.com/jobs/45764,2026-12-14,amaris
 Bel Group,54273,VIE - Project Engineer - UNITED STATES,"Brookings, USA, SD, 57006",https://jobs.groupe-bel.com/job/VIE-Project-Engineer-UNITED-STATES/54273-en_US,2026-10-05,bel
 Equans,88866,VIE Ingénieur Hygiène Sécurité Environnement (H/F),"Milan, Italy",https://www.equans.com/en/jobs/88866-vie-ingenieur-hygiene-securite-environnement-h-f,2026-12-05,equans
 Clarins,38475,"VIE – E-Commerce Technical Specialist (New York, USA) H/F/X","Paris, France",https://www.groupeclarins.com/job-offer/vie-e-commerce-technical-specialist-new-york-usa-h-f-x/,2026-05-26,clarins
