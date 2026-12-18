@@ -1,4 +1,6 @@
 company,id,title,location,url,date,source
+Crédit Agricole,2026-114613,VIE Prague - Compliance Officer M/F,  Prague - Czech Republic,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170469-124-vie-prague---compliance-officer-mf-reference--2026-114613--/,2026-12-18,creditagricole
+Crédit Agricole,2026-109846,International Business Development Analyst,FRANKFURT - Germany,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-international-business-development-analyst-reference--2026-109846--/,2026-12-18,creditagricole
 Crédit Agricole,2026-118382,VIE - Innovation & AI Lead H/F,  Luxembourg - Luxembourg,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170477-124-vie---innovation-et-ai-lead-hf-reference--2026-118382--/,2026-12-18,creditagricole
 Crédit Agricole,2026-116589,VIE - Actuary H/F,"  Shiodome Sumitomo Bldg. 14F, 15F 1-9-2, Higashi-Shimbashi, Minato-ku, Tokyo 105-0021 Japan - Japan",https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170462-137-vie---actuary-hf-reference--2026-116589--/,2026-12-17,creditagricole
 Crédit Agricole,2026-118132,VIE - Collateral  Management Officer H/F,Luxembourg - Luxembourg,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170479-136-vie---collateral--management-officer-hf-reference--2026-118132--/,2026-12-17,creditagricole
@@ -10,14 +12,12 @@ Crédit Agricole,2026-118266,Middle office Analyst M/F,Tokyo - Japan,https://gro
 Crédit Agricole,2026-117348,Organization Project Manager F/M,TAIPEI - Taiwan,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-organization-project-manager-fm-reference--2026-117348--/,2026-12-12,creditagricole
 Crédit Agricole,2026-117343,Business Analyst,TOKYO - Japan,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170477-4-business-analyst-reference--2026-117343--/,2026-12-12,creditagricole
 Crédit Agricole,2026-117321,Coverage Analyst M/F,Buenos Aires - Argentina,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-coverage-analyst-mf-reference--2026-117321--/,2026-12-12,creditagricole
-Crédit Agricole,2026-109846,International Business Development Analyst,FRANKFURT - Germany,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-international-business-development-analyst-reference--2026-109846--/,2026-12-11,creditagricole
 Crédit Agricole,2026-109017,VIE - Data Analyst H/F,  Lisbonne - Portugal,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170477-137-vie---data-analyst-hf-reference--2026-109017--/,2026-12-10,creditagricole
 Crédit Agricole,2026-118145,Junior Compliance Officer- VIE M/F,MILANO - Italy,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170469-127-junior-compliance-officer--vie-mf-reference--2026-118145--/,2026-12-09,creditagricole
 Crédit Agricole,2026-118123,Counterparty Credit Analyst  M/F,SYDNEY - Australia,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-counterparty-credit-analyst--mf-reference--2026-118123--/,2026-12-09,creditagricole
 Crédit Agricole,2026-118099,Quantitative Research Analyst M/F,Singapour - Singapore,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170466-4-quantitative-research-analyst-mf-reference--2026-118099--/,2026-12-09,creditagricole
 Crédit Agricole,2026-118112,VIE CONTROLEUR DEPOSITAIRE (H/F) M/F,  Nyon - Switzerland,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170470-136-vie-controleur-depositaire-hf-mf-reference--2026-118112--/,2026-12-08,creditagricole
 Crédit Agricole,2026-118067,Crédit Officer (V.I.E) H/F,LUXEMBOURG - Luxembourg,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170470-127-credit-officer-vie-hf-reference--2026-118067--/,2026-12-07,creditagricole
-Crédit Agricole,2026-114613,VIE Prague - Compliance Officer M/F,  Prague - Czech Republic,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170469-124-vie-prague---compliance-officer-mf-reference--2026-114613--/,2026-12-07,creditagricole
 Crédit Agricole,2026-117071,VIE - Operational Risk Officer M/F,München - Germany,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170470-136-vie---operational-risk-officer-mf-reference--2026-117071--/,2026-12-04,creditagricole
 Crédit Agricole,2026-117300,VIE - Project Coordinator - Investment Fund Services H/F,Luxembourg - Luxembourg,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170463-136-vie---project-coordinator---investment-fund-services-hf-reference--2026-117300--/,2026-11-26,creditagricole
 Crédit Agricole,2026-117615,Cross Border Product Management & Delivery VIE M/F,  Dublin - Ireland,https://groupecreditagricole.jobs/en/our-jobs-offer/1478-170465-124-cross-border-product-management-et-delivery-vie-mf-reference--2026-117615--/,2026-11-19,creditagricole
@@ -202,16 +202,15 @@ AIRBUS DEFENCE AND SPACE SAS,249477,“VIE 2027- Business Development Support �
 PLANISWARE,249425,Business Systems Engineer (H/F),"SAN FRANCISCO -CA-, ETATS-UNIS",https://mon-vie-via.businessfrance.fr/offres/249425,2026-12-14,businessfrance
 ASF ACT DIGITAL,249123,Junior IT Support (H/F),"LISBONNE, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/249123,2026-12-04,businessfrance
 ASF ACT DIGITAL,246045,Mid Fullstack Developer Java w/ Angular (H/F),"LISBONNE, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/246045,2026-12-04,businessfrance
-ASF ACT DIGITAL,238284,Site Reliability Engineer (SRE) – Batch Operations (H/F),"PORTO, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/238284,2026-12-04,businessfrance
-ASF ACT DIGITAL,238281,Production Support Engineer (N2) – DevOps Environment (H/F),"PORTO, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/238281,2026-12-04,businessfrance
+ASF ACT DIGITAL,238284,Site Reliability Engineer (SRE) – Batch Operations (H/F),"LISBONNE, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/238284,2026-12-04,businessfrance
+ASF ACT DIGITAL,238281,Production Support Engineer (N2) – DevOps Environment (H/F),"LISBONNE, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/238281,2026-12-04,businessfrance
 ORANGE,249116,Analyste CyberSOC (H/F),"KUALA LUMPUR, MALAISIE",https://mon-vie-via.businessfrance.fr/offres/249116,2026-12-03,businessfrance
 ORANGE,249115,Analyste CyberSOC (H/F),"PETROPOLIS, BRESIL",https://mon-vie-via.businessfrance.fr/offres/249115,2026-12-03,businessfrance
 CAISSE DES DEPOTS ET CONSIGNATIONS,249112,Chargé(e) de mission auprès du Délégué permanent du groupe Caisse des Dépôts à Bruxelles (H/F),"BRUXELLES, BELGIQUE",https://mon-vie-via.businessfrance.fr/offres/249112,2026-12-03,businessfrance
 ALTEN,248943,Global Service Desk Analyst (H/F),"BARCELONE, ESPAGNE",https://mon-vie-via.businessfrance.fr/offres/248943,2026-11-30,businessfrance
 SCOR SE,248720,L&H Actuarial Data Scientist (H/F),SINGAPOUR,https://mon-vie-via.businessfrance.fr/offres/248720,2026-11-24,businessfrance
-ASF ACT DIGITAL,247983,Fullstack Developer Java w/ Angular (H/F),"PORTO, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/247983,2026-11-24,businessfrance
+ASF ACT DIGITAL,247983,Fullstack Developer Java w/ Angular (H/F),"LISBONNE, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/247983,2026-11-24,businessfrance
 AMARIS FRANCE SAS,248576,Human Resources Officer (F/M/X) (H/F),"PORTO, PORTUGAL",https://mon-vie-via.businessfrance.fr/offres/248576,2026-11-23,businessfrance
-BOUYGUES TRAVAUX PUBLICS,248404,VIE Snr Engineer (H/F),"LONDRES, ROYAUME-UNI",https://mon-vie-via.businessfrance.fr/offres/248404,2026-11-17,businessfrance
 AEW,247603,V.I.E. - 12 mois- Contrôle interne et compliance F/H - Luxembourg (H/F),LUXEMBOURG,https://mon-vie-via.businessfrance.fr/offres/247603,2026-10-29,businessfrance
 FM LOGISTIC CORPORATE,249733,V.I.E - IT Integration Project Officer (WMS / TMS / Middleware) M/F (H/F),"ILLESCAS, ESPAGNE",https://mon-vie-via.businessfrance.fr/offres/249733,2026-12-17,businessfrance
 INTYS,247378,Consultant - Banking & Insurance (H/F),"BRUXELLES, BELGIQUE",https://mon-vie-via.businessfrance.fr/offres/247378,2026-12-14,businessfrance
@@ -219,7 +218,6 @@ SERVICES TECHNIQUES SCHLUMBERGER,248709,VIE Sourcing specialist( Chemicals and F
 AIRBUS,249252,2027_VIE Canada Communications Advisor - H/F (H/F),"FORT ERIE, CANADA",https://mon-vie-via.businessfrance.fr/offres/249252,2026-12-08,businessfrance
 MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES,249728,Chargé(e) de mission pédagogique (H/F),"MALABO, GUINEE EQUATORIALE",https://mon-vie-via.businessfrance.fr/offres/249728,2026-12-16,businessfrance
 MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES,249732,Chargé(e) de mission scientifique (recherche et environnement) (H/F),"YAOUNDE, CAMEROUN",https://mon-vie-via.businessfrance.fr/offres/249732,2026-12-16,businessfrance
-MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES,249731,Chargé(e) de mission (pôle enjeux globaux) (H/F),"NEW YORK  -NY-, ETATS-UNIS",https://mon-vie-via.businessfrance.fr/offres/249731,2026-12-16,businessfrance
 MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES,249585,Chargé(e) de mission (pédagogique) (H/F),"MEXICO, MEXIQUE",https://mon-vie-via.businessfrance.fr/offres/249585,2026-12-14,businessfrance
 DIEHL METERING SAS,247320,SUPPORT TECHNIQUE LATAM (H/F),"BOGOTA, COLOMBIE",https://mon-vie-via.businessfrance.fr/offres/247320,2026-12-17,businessfrance
 MARINELEC,247073,INGENIEUR TECHNICO-COMMERCIAL EXPORT (ZONE ASIE) (H/F),SINGAPOUR,https://mon-vie-via.businessfrance.fr/offres/247073,2026-11-30,businessfrance
@@ -389,8 +387,8 @@ Danone,29370,"VIE 24 months -Fermentation and Phage Technologist - Barcelone - F
 Danone,29178,"VIE 12 months - Global BAW Program Coordinator - Barcelone - February 1, 2027 - M/W","Barcelona, Cataluña, Spain",https://careers.danone.com/fr/fr/jobs/vie-12-months-global-baw-program-coordinator-barcelone-february-1-2027-m-w-29178-en-us.html,2026-11-25,danone
 EssilorLuxottica,1406406133,VIE Ingénieur(e) Développement de Produits,"Tuam, IE",https://careers.essilorluxottica.com/job/Tuam-VIE-Ing%C3%A9nieur%28e%29-D%C3%A9veloppement-de-Produits/1406406133/,,essilorluxottica
 EssilorLuxottica,1403968633,VIE - EHS - Spécialiste EHS & Management des Risques  H/F,"Tuam, IE",https://careers.essilorluxottica.com/job/Tuam-VIE-EHS-Sp%C3%A9cialiste-EHS-&-Management-des-Risques-HF/1403968633/,,essilorluxottica
-EssilorLuxottica,1403696433,VIE - Analyste Qualité Système - QMS Compliance H/F,"Tuam, IE",https://careers.essilorluxottica.com/job/Tuam-VIE-Analyste-Qualit%C3%A9-Syst%C3%A8me-QMS-Compliance-HF/1403696433/,,essilorluxottica
 EssilorLuxottica,1402950233,VIE - Spécialiste Qualité & Développement H/F,"Tuam, IE",https://careers.essilorluxottica.com/job/Tuam-VIE-Sp%C3%A9cialiste-Qualit%C3%A9-&-D%C3%A9veloppement-HF/1402950233/,,essilorluxottica
+EssilorLuxottica,1403696433,VIE - Analyste Qualité Système - QMS Compliance H/F,"Tuam, IE",https://careers.essilorluxottica.com/job/Tuam-VIE-Analyste-Qualit%C3%A9-Syst%C3%A8me-QMS-Compliance-HF/1403696433/,,essilorluxottica
 EssilorLuxottica,1441733433,VIE - Spécialiste Amélioration Continue (H/F),"Montreal, CA",https://careers.essilorluxottica.com/job/Montreal-VIE-Sp%C3%A9cialiste-Am%C3%A9lioration-Continue-%28HF%29-QC/1441733433/,,essilorluxottica
 Sopra Steria,9112,V.I.E PLM Product Owner,"Madrid, Spain",https://careers.soprasteria.com/job/v-i-e-plm-product-owner-in-madrid-spain-jid-9112,,soprasteria
 Sopra Steria,9115,V.I.E Ingénieur des Procédés Industriels,"Madrid, Spain",https://careers.soprasteria.com/job/v-i-e-ingenieur-des-procedes-industriels-in-madrid-spain-jid-9115,,soprasteria
@@ -405,7 +403,7 @@ Renault,50281914,VIE Inde: Buyer Engineering Services H/F,Boulogne Billancourt,h
 Renault,50287924,VIE Inde : Ingénieur Stratégie Matériaux Produits Plats : Sélection des Matériaux et Enjeux Environnementaux F/H,Boulogne Billancourt,https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Boulogne-Billancourt/VIE-Inde---Ingnieur-Stratgie-Matriaux-Produits-Plats---Slection-des-Matriaux-et-Enjeux-Environnementaux-F-H_JOBREQ_50287924,Offre publiée il y a 29 jours,renault
 Dassault Aviation,15996,VIE été 2027 - Ingénieur de production pour l'INDE F/H,Inde,https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-vie-ete-2027-ingenieur-de-production-pour-l-inde-f-h_15996.aspx,2026-12-17,dassaultaviation
 Dassault Aviation,16009,VIE INGENIEUR DE PRODUCTION - NAGPUR - INDE F/H,NAGPUR - INDE,https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-vie-ingenieur-de-production-nagpur-inde-f-h_16009.aspx,2026-12-16,dassaultaviation
-Amaris Consulting,45651,VIE - Q&R Consultant (F/M/X) ,"Rotterdam, Netherlands",https://careers.amaris.com/jobs/45651,2026-12-17,amaris
+Amaris Consulting,45651,VIE - Q&R Consultant (F/M/X) ,"Rotterdam, Netherlands",https://careers.amaris.com/jobs/45651,2026-12-18,amaris
 Equans,88866,VIE Ingénieur Hygiène Sécurité Environnement (H/F),"Milan, Italy",https://www.equans.com/en/jobs/88866-vie-ingenieur-hygiene-securite-environnement-h-f,2026-12-15,equans
 Clarins,38475,"VIE – E-Commerce Technical Specialist (New York, USA) H/F/X","Paris, France",https://www.groupeclarins.com/job-offer/vie-e-commerce-technical-specialist-new-york-usa-h-f-x/,2026-05-26,clarins
 Orano,17726,Contrôleur de gestion F/H,"Tashkent, Uzbekistan",https://jobs.orano.group/en_US/jobs/JobDetail/VIE-Contr-leur-de-Gestion-Ouzb-kistan/17726?source=External%2BCareers%2BMarketplace,2026-12-17,orano
