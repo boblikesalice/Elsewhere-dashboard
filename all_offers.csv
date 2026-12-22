@@ -1,9 +1,9 @@
 company,id,title,location,url,date,source
 BNP Paribas,v-i-e-compliance-analyst-h-f-sofia,V.I.E - Compliance analyst H/F - Sofia,"Sofia, Sofia-ville, Bulgarie",https://group.bnpparibas/emploi-carriere/offre-emploi/v-i-e-compliance-analyst-h-f-sofia,,bnpparibas
+BNP Paribas,vie-transaction-control-monitoring-manager-francfort-h-f,VIE - Transaction Control Monitoring Manager - Francfort H/F,"Francfort, Hesse, Allemagne",https://group.bnpparibas/emploi-carriere/offre-emploi/vie-transaction-control-monitoring-manager-francfort-h-f,,bnpparibas
 BNP Paribas,v-i-e-commodity-sales-assistant-bruxelles-h-f-12-mois,"V.I.E - Commodity sales Assistant - Bruxelles, H/F - 12 mois","Bruxelles, Bruxelles, Belgique",https://group.bnpparibas/emploi-carriere/offre-emploi/v-i-e-commodity-sales-assistant-bruxelles-h-f-12-mois,,bnpparibas
-BNP Paribas,vie-security-coordinator-goteborg-h-f,VIE - Security Coordinator - Göteborg H/F,"Göteborg, Comté de Västra Götaland, Suède",https://group.bnpparibas/emploi-carriere/offre-emploi/vie-security-coordinator-goteborg-h-f,,bnpparibas
+Société Générale,26000OBP-en,V.I.E. Supervision Accounting Agent,"Luxembourg, Luxembourg",https://careers.societegenerale.com/en/job-offers/vie-supervision-accounting-agent-26000OBP-en,2026-12-22,societegenerale
 Société Générale,26000N5O-en,V.I.E. Fund Distribution Officer,"Luxembourg, Luxembourg",https://careers.societegenerale.com/en/job-offers/vie-fund-distribution-officer-26000N5O-en,2026-12-21,societegenerale
-Société Générale,26000O6G-en,V.I.E. Structured Finance Analyst,"Luxembourg, Luxembourg",https://careers.societegenerale.com/en/job-offers/vie-structured-finance-analyst-26000O6G-en,2026-12-18,societegenerale
 Société Générale,26000OBR-fr,V.I.E Chargé de conformité - Risques réglementaires et protection des données H/F,"Luxembourg, Luxembourg",https://careers.societegenerale.com/offres-d-emploi/vie-charge-de-conformite-risques-reglementaires-et-protection-des-donnees-h-f-26000OBR-fr,2026-12-18,societegenerale
 Société Générale,26000LJR-fr,VIE EN_ IT Analyst,"Hambourg, Allemagne",https://careers.societegenerale.com/offres-d-emploi/vie-en-it-analyst-26000LJR-fr,2026-12-17,societegenerale
 Société Générale,26000LJR-en,V.I.E - Risk & Compliance Officer,"Hambourg, Allemagne",https://careers.societegenerale.com/en/job-offers/vie-risk-compliance-officer-26000LJR-en,2026-12-17,societegenerale
@@ -231,7 +231,6 @@ Thélios,LVMHEO00470,VIE - Finance,"New York, United States",https://www.lvmh.co
 Moët Hennessy,MHWS01042,INTERNAL CONTROL JUNIOR MANAGER - MHMX,"Mexico City, Mexico",https://www.lvmh.com/fr/nous-rejoindre/nos-offres/MHWS01042,2026-11-23,lvmh
 Fashion Group,FADIV01114,IT Project Management - VIE,"New York, United States",https://www.lvmh.com/fr/nous-rejoindre/nos-offres/FADIV01114,2026-11-15,lvmh
 Christian Dior Couture,CDC15429,VIE - Product Merchandiser Assistant,"Dubai, United Arab Emirates",https://www.lvmh.com/fr/nous-rejoindre/nos-offres/CDC15429,2026-11-15,lvmh
-Natixis CIB Milan,163306,V.I.E. - 12 months - Sales Assistant F/M - Milan,Milan,https://recrutement.bpce.fr/job/v-i-e-12-months-sales-assistant-f-m-milan,,bpce
 AEW Invest GMBH,163266,V.I.E. - 12 months - Junior Asset Manager F/M - Düsseldorf,Düsseldorf,https://recrutement.bpce.fr/job/v-i-e-12-months-junior-asset-manager-f-m-dusseldorf,,bpce
 Natixis CIB Australia,162857,V.I.E. - 12 months - Acquisition & Strategic Finance F/M - Sydney,Sydney,https://recrutement.bpce.fr/job/v-i-e-12-months-acquisition-strategic-finance-f-m-sydney,,bpce
 Natixis CIB North America,162844,V.I.E. - 18 months - Equities Financial Engineering–Marketing F/M - New York,New York,https://recrutement.bpce.fr/job/v-i-e-18-months-equities-financial-engineering-marketing-f-m-new-york,,bpce
@@ -304,8 +303,11 @@ Vinci,45747484736,V.I.E – Superviseur Travaux F/H,"Rueil, Ile-de-France, Franc
 Vinci,45879518912,VIE - Ingénieur prévention F/H,"Nanterre, Ile-de-France, France",https://jobs.vinci.com/en/job/nanterre/vie-ingenieur-prevention-f-h/1440/45879518912,,vinci
 Vinci,46807938240,VIE - Assistant Chef de projet F/H - Neuchâtel F/H,"Neuchâtel, Canton of Neuchâtel, Switzerland",https://jobs.vinci.com/en/job/neuchatel/vie-assistant-chef-de-projet-f-h-neuchatel-f-h/1440/46807938240,,vinci
 Vinci,46967794944,VIE - Application Support Engineer F/M,"Toronto, Ontario, Canada",https://jobs.vinci.com/en/job/toronto/vie-application-support-engineer-f-m/1440/46967794944,,vinci
+Vinci,47264631680,VIE - Consultant SAP SD /CS F/H,"Saint-Denis, Ile-de-France, France",https://jobs.vinci.com/en/job/saint-denis/vie-consultant-sap-sd-cs-f-h/1440/47264631680,,vinci
+Vinci,47407116416,VIE MEP Engineer F/H,"Boca Chica, Provincia de Santo Domingo, Dominican Republic",https://jobs.vinci.com/en/job/boca-chica/vie-mep-engineer-f-h/1440/47407116416,,vinci
 Vinci,46854278848,V.I.E  Purchasing assignment F/H,"Gatwick, England, United Kingdom",https://jobs.vinci.com/en/job/gatwick/v-i-e-purchasing-assignment-f-h/1440/46854278848,,vinci
 Vinci,46996335552,"V.I.E. SAP Controlling Analyst - Bottrop, GERMANY F/H","Bottrop, North Rhine-Westphalia, Germany",https://jobs.vinci.com/en/job/bottrop/v-i-e-sap-controlling-analyst-bottrop-germany-f-h/1440/46996335552,,vinci
+Vinci,45891765376,VIE -  Ingénieur matériel F/H,"Nanterre, Ile-de-France, France",https://jobs.vinci.com/en/job/nanterre/vie-ingenieur-materiel-f-h/1440/45891765376,,vinci
 Bouygues,38715,VIE Procurement,"CULCAIRN, Australie",https://joining.bouygues.com/global/fr/job/38715,2026-12-16,bouygues
 Bouygues,25470,Graduate Program Travaux - Région Alpes F/H,"MERY, France",https://joining.bouygues.com/global/fr/job/25470,2026-08-06,bouygues
 Bouygues,25471,Graduate Program Travaux VRD - Région IDF F/H,"MAGNY-LES-HAMEAUX, France",https://joining.bouygues.com/global/fr/job/25471,2026-08-06,bouygues
@@ -398,6 +400,7 @@ Numberly,8856694,Data & Digital Marketing Consultant - VIE -  New York,New York,
 Numberly,8228011,Forward Deployed Engineer - AI & Data Analyst (VIE - New York),"Paris, New York",https://joinus.numberly.com/jobs/8228011-forward-deployed-engineer-ai-data-analyst-vie-new-york,,numberly
 Lacoste,4679281,VIE Regional Controller NORCAM - Montreal,Montréal,https://careers.lacoste.com/en/annonce/4679281-vie-regional-controller-norcam-montreal-h2w-1z3-montreal,,lacoste
 L'Oréal,47407391872,Industrial Financial Controller - VIE (Operations),"Libramont, Wallonie, Belgique",https://careers.loreal.com/fr/emploi/libramont/industrial-financial-controller-vie-operations/3456/47407391872,,loreal
+Hello Pomelo,HP_rqa4LR5,Product Builder ,"Barcelona, Spain",https://hello-pomelo.welcomekit.co/companies/hello-pomelo/jobs/product-builder_barcelona_HP_rqa4LR5,2026-12-22,hellopomelo
 Hello Pomelo,HP_JZ5ARx8,Software engineer - Referent technique,"Barcelona, Spain",https://hello-pomelo.welcomekit.co/companies/hello-pomelo/jobs/software-engineer-referent-technique_barcelona,2026-12-22,hellopomelo
 Hello Pomelo,HP_mZz31qJ,Product Manager e-commerce (H/F) VIE Barcelone,"Barcelona, Spain",https://hello-pomelo.welcomekit.co/companies/hello-pomelo/jobs/product-manager-e-commerce-h-f-vie-barcelone_barcelona,2026-11-02,hellopomelo
 Petit Forestier,R22028,V.I.E – Attaché(e) commercial(e) / Business Developer (H/F),"Bruxelles, Belgique",https://greenday.wd502.myworkdayjobs.com/fr-FR/PF/job/Bruxelles-Belgique/Attach-e--commercial-e----Business-Developer--H-F-_R22028,Offre publiée il y a 30 jours ou plus,petitforestier
